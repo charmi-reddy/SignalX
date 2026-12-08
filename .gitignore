@@ -1,0 +1,55 @@
+# Environment files and secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+cloudfront.env
+cognito.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# AWS and AgentCore local state
+agentcore/.cli/
+agentcore/.cache/
+agentcore/cdk/cdk.out/
+.aws/
+
+# Deployment artifacts
+*.zip
+*.tar
+*.tar.gz
+
+# Logs and local data
+*.log
+data/
+datasets/
+processed/
+audit_logs/
+
+# AWS local configuration and state
+aws-targets.json
+deployed-state.json
+*.env.local
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.csv
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
